@@ -1,0 +1,111 @@
+Simulation Output
+Test Run 1 – Successful Quiz
+Input
+User Name: Rahul
+
+Question 1
+What does HTML stand for?
+
+A. Hyper Text Markup Language
+B. High Text Machine Language
+C. Hyperlink Text Management Language
+D. Home Tool Markup Language
+
+Selected: A
+
+Output:
+
+Correct
+Score: 1
+
+Question 2
+Which language is used to style web pages?
+
+A. Python
+B. CSS
+C. Java
+D. SQL
+
+Selected: B
+
+Output:
+
+Correct
+Score: 2
+
+Question 3
+Which language is mainly used to make web pages interactive?
+
+A. JavaScript
+B. HTML
+C. CSS
+D. XML
+
+Selected: A
+
+Output:
+
+Correct
+Score: 3
+
+Question 4
+Which symbol is used for an ID selector in CSS?
+
+A. .
+B. #
+C. *
+D. @
+
+Selected: B
+
+Output:
+
+Correct
+Score: 4
+
+Question 5
+Which keyword declares a variable in JavaScript?
+
+A. variable
+B. int
+C. let
+D. define
+
+Selected: C
+
+Output:
+
+Correct
+Score: 5
+
+Final Output
+================================
+        QUIZ COMPLETED
+================================
+
+Name       : Rahul
+Total      : 5
+Correct    : 5
+Wrong      : 0
+Percentage : 100%
+Status     : PASS
+
+================================
+
+Simulation Run 2 – Failed Quiz
+Name       : Student
+Total      : 5
+Correct    : 2
+Wrong      : 3
+Percentage : 40%
+Status     : FAIL
+
+Simulation Run 3 – No Answers Selected
+When the user clicks Next without selecting an option:
+
+Please select an answer.
+
+The application remains on the current question until an answer is selected.
+
+Conclusion
+The simulation demonstrates that the application correctly accepts user input, displays questions, validates answers, calculates scores, calculates percentages, and displays the appropriate PASS or FAIL status.

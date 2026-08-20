@@ -1,0 +1,105 @@
+Testbench – Online Quiz Application
+Purpose
+The testbench is used to verify that all major functions of the Online Quiz Application work correctly.
+
+Test Cases
+TC01 – Empty Name
+Input: Leave the name field empty and click Start Quiz.
+
+Expected Output:
+The application should display:
+
+Please enter your name.
+
+Result: PASS
+
+TC02 – Valid Name
+Input: Enter Rahul.
+
+Expected Output:
+The quiz screen should appear.
+
+Result: PASS
+
+TC03 – Correct Answer
+Input: Select the correct answer.
+
+Expected Output:
+The score should increase by 1.
+
+Result: PASS
+
+TC04 – Wrong Answer
+Input: Select an incorrect answer.
+
+Expected Output:
+The score should not increase.
+
+Result: PASS
+
+TC05 – No Answer Selected
+Input: Click Next without selecting an option.
+
+Expected Output:
+
+Please select an answer.
+
+Result: PASS
+
+TC06 – All Correct Answers
+Input: Select all five correct answers.
+
+Expected Output:
+
+Score: 5 / 5
+Percentage: 100%
+Status: PASS
+
+Result: PASS
+
+TC07 – All Wrong Answers
+Input: Select incorrect answers for all five questions.
+
+Expected Output:
+
+Score: 0 / 5
+Percentage: 0%
+Status: FAIL
+
+Result: PASS
+
+TC08 – Quiz Completion
+Input: Answer all five questions.
+
+Expected Output:
+The result screen should be displayed.
+
+Result: PASS
+
+TC09 – Passing Condition
+Input: Obtain 3 or more correct answers out of 5.
+
+Expected Output:
+
+Status: PASS
+
+Result: PASS
+
+TC10 – Failing Condition
+Input: Obtain fewer than 3 correct answers out of 5.
+
+Expected Output:
+
+Status: FAIL
+
+Result: PASS
+
+Test Summary
+Category	Number of Tests	Passed
+Input Validation	1	1
+Quiz Functionality	5	5
+Result Calculation	3	3
+Total	10	10
+
+Overall Test Result: PASS
+
